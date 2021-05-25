@@ -4,13 +4,4 @@
 
 Overview Implementations:
 <hr>
-    data_convert(data, target_type, form)
-
-Parameters
-• data(int or str) – 
-• target_type(int) – [ 0:bin, 1:int, 2:hex ] default 2
-• form(int) – [0:verilog form, 1:normal ] default 0
-
-Return type
-	str
-
+    *data_convert*
