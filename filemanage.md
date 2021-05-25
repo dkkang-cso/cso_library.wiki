@@ -74,6 +74,7 @@ find_by_type(self, path, filetype)
 
        (list)
 
+<hr>
 
 
 >## 2. file_arrange
