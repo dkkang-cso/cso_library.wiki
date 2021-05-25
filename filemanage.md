@@ -74,3 +74,27 @@ find_by_type(self, path, filetype)
 
        (list)
 
+
+>## 2. file_arrange
+* Remove comments from file
+
+
+Overview Implementations:
+****
+
+```python
+remove_comment(filepath, returnType, returnFilePath) 
+```
+
+*Parameters*
+
+     • filepath(str) 
+
+     • returnType(str) – [‘str’] TBD 
+
+     • returnFilePath(str)
+
+
+*Return type*
+
+       (str)
