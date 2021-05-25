@@ -1,14 +1,20 @@
-### 1. file select
+### 1. file_select
 * Library that outputs all of sub-files, starting with a specific directory.
 
 Overview Implementations:
 ***
 
 ```python
-#open specific files
+#find all files and directories from specific directory
 
-open(file,path) 
+find_all_file(self, path, option=0) 
 ```
+
+*Parameters*
+
+     • path(string) 
+
+     • option(int) – [ 0:all_type, 1:only_file, 2:only_dir ] 
 
 *Return type*
 
