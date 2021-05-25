@@ -75,6 +75,7 @@ find_by_type(self, path, filetype)
        (list)
 
 
+
 >## 2. file_arrange
 * Remove comments from file
 
