@@ -10,9 +10,6 @@ open(file,path)
 
 * Open specific files
 
-*Parameters*
-
-
 *Return type*
 
        (list)
