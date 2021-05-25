@@ -1,15 +1,14 @@
-### 1. data_num_convert
-* Load a file to locate a specific word user want
+### 1. file select
+* Library that outputs all of sub-files, starting with a specific directory.
 
 Overview Implementations:
 ***
 
 ```python
 #open specific files
+
 open(file,path) 
 ```
-
-* Open specific files
 
 *Return type*
 
