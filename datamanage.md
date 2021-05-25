@@ -36,7 +36,6 @@ Parameters
 Return type
 
        (int)
-
 <hr>
 
 ```python
