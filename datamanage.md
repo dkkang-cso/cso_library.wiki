@@ -24,7 +24,7 @@ Return type
 <hr>
 
 ```python
-data_convert(data ,target_type, form) 
+*data_to_int(data ,target_type, form)* 
 ```
 
 Parameters
