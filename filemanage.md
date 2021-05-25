@@ -12,6 +12,7 @@ find_all_file(self, path, option=0)
 
 *Parameters*
 
+     # file
      • path(string) 
 
      • option(int) – [ 0:all_type, 1:only_file, 2:only_dir ] 
