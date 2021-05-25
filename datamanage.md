@@ -3,7 +3,7 @@
 * Various data convert modules such as check numerical form and output of verilog/normal form.
 
 Overview Implementations:
-<hr>
+***
 
 ```python
 data_convert(data ,target_type, form) 
