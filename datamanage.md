@@ -5,7 +5,7 @@
 Overview Implementations:
 <hr>
 
-    data_convert(data, target_type,_form_)
+    data_convert(*data*, *target_type*,*form*)
 
 Parameters
 • data(int or str) – 
