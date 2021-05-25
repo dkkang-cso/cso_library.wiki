@@ -6,7 +6,7 @@ Overview Implementations:
 <hr>
 
 ```
-data_convert(data ,target_type, form) 
+data_convert(*data* ,target_type, form) 
 ```
 
 Parameters
