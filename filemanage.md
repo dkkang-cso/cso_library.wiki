@@ -7,12 +7,11 @@ Overview Implementations:
 ```python
 #find all files and directories from specific directory
 
-find_all_file(self, path, option=0) 
+find_all_file(self, path, option) 
 ```
 
 *Parameters*
 
-     # file
      • path(string) 
 
      • option(int) – [ 0:all_type, 1:only_file, 2:only_dir ] 
@@ -24,30 +23,54 @@ find_all_file(self, path, option=0)
 <hr>
 
 ```python
-data_to_int(data, convert_mode)
+#find all files and directories from current directory
+
+find_current_file(self, path, option)
 ```
 
 *Parameters*
 
-     • data(int) 
+     • path(string)
 
-     • convert_mode – [ 0:bin, 1:int, 2:hex ] 
+     • option(int) – [ 0:all_type, 1:only_file, 2:only_dir ] 
 
 *Return type*
 
        (int)
+
 <hr>
 
 ```python
-int_to_data(self, data_type)
+#find files from specific directories
+
+find_by_filename(self, path, filename)
 ```
 
 *Parameters*
 
-     • data(int) 
+     • path(string) 
 
-     • convert_type – [ 0:bin, 1:int, 2:hex ] 
+     • filename(string)
 
 *Return type*
 
-       (str)
+       (list)
+
+<hr>
+
+```python
+#find specific file type from a specific directory
+
+find_by_type(self, path, filetype)
+```
+
+*Parameters*
+
+     • path(string) 
+
+     • filetype(string)
+
+*Return type*
+
+       (list)
+
