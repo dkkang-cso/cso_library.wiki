@@ -17,7 +17,7 @@ data_convert(data ,target_type, form)
 
      • form(int) – [ 0:verilog form, 1:normal ] default 0
 
-Return type
+*Return type*
 
        (str)
 
@@ -27,13 +27,13 @@ Return type
 data_to_int(data, convert_mode)
 ```
 
-Parameters
+*Parameters*
 
      • data(int) 
 
      • convert_mode – [ 0:bin, 1:int, 2:hex ] 
 
-Return type
+*Return type*
 
        (int)
 <hr>
@@ -42,13 +42,13 @@ Return type
 int_to_data(self, data_type)
 ```
 
-Parameters
+*Parameters*
 
      • data(int) 
 
      • convert_type – [ 0:bin, 1:int, 2:hex ] 
 
-Return type
+*Return type*
 
        (str)
 
