@@ -19,23 +19,38 @@ Parameters
 
 Return type
 
-       str
+       (str)
 
 <hr>
 
 ```python
-*data_to_int(data ,target_type, form)* 
+data_to_int(data, convert_mode)
 ```
 
 Parameters
 
-     • data(int or str) 
+     • data(int) 
 
-     • target_type(int) – [ 0:bin, 1:int, 2:hex ] default 2
-
-     • form(int) – [ 0:verilog form, 1:normal ] default 0
+     • convert_mode – [ 0:bin, 1:int, 2:hex ] 
 
 Return type
 
-       str
+       (int)
+
+<hr>
+
+```python
+int_to_data(self, data_type)
+```
+
+Parameters
+
+     • data(int) 
+
+     • convert_type – [ 0:bin, 1:int, 2:hex ] 
+
+Return type
+
+       (str)
+
 
